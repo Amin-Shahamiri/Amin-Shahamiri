@@ -26,6 +26,7 @@
 
 ### 🔧 Infrastructure & DevOps
 
+- **[production-grade-system-design](https://github.com/Amin-Shahamiri/production-grade-system-design)** — Production Grade System Design - MicroService Architecture - The platform around it is the point: queues, data stores, identity, CI/CD, GitOps, and autoscaling, observability, security testing, and load testing.
 - **[dockerized-moodle](https://github.com/Amin-Shahamiri/dockerized-moodle)** — Production Docker Compose stack for Moodle LMS behind Nginx with automatic TLS via Certbot
 - **[nginx-fail2ban-stack](https://github.com/Amin-Shahamiri/nginx-fail2ban-stack)** — Containerized Node.js API behind Nginx reverse proxy with rate limiting and Fail2ban auto-banning, tested on real cloud servers
 - **[nextcloud-collabora-stack](https://github.com/Amin-Shahamiri/nextcloud-collabora-stack)** — Production-ready self-hosted alternative to Google Drive & Docs using Nextcloud and Collabora Online

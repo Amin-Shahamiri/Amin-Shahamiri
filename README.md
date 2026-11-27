@@ -11,7 +11,7 @@
 | Area | Technologies |
 |------|-------------|
 | **DevOps & CI/CD** | Docker, Docker Compose, Kubernetes, GitHub Actions, GHCR |
-| **Infrastructure as Code** | Terraform *(learning)* |
+| **Infrastructure as Code** | Terraform |
 | **Cloud** | AWS (EC2, S3, VPC, IAM), ArvanCloud |
 | **Systems** | Linux (Ubuntu, Rocky), Windows Server, VMware ESXi, Proxmox |
 | **Networking** | Nginx, HAProxy, Reverse Proxy, Load Balancing, DNS, MikroTik |
@@ -47,7 +47,6 @@
 
 ## 📈 Currently
 
-- 📚 Learning **Terraform** for Infrastructure as Code
 - 🏅 Preparing for **AWS Solutions Architect** certification
 - 🔍 Looking for open-source DevOps projects to contribute to
 
